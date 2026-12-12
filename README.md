@@ -1,4 +1,9 @@
-# AI-First CRM HCP Module
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/93add8e8-c8da-48fc-9fd5-85fced4bdf3e" /># AI-First CRM HCP Module
+
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/c1d65bd1-2f5e-4ec4-ab02-2fd9442b3226" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/985970a5-584f-4823-b1e6-bde05672f792" />
+
+
 
 An AI-powered Customer Relationship Management (CRM) AI-First CRM HCP application developed.
 
@@ -155,7 +160,7 @@ http://127.0.0.1:8000/docs
 
 ---
 
-## Assignment Requirements Implemented
+## Requirements Implemented
 
 - Log Interaction Screen
 - React + Redux frontend
